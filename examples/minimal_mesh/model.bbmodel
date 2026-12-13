@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "format_version": "5.0",
+    "model_format": "free",
+    "box_uv": false,
+    "model_identifier": "mesh_mob_bridge_fixture"
+  },
+  "name": "Mesh Mob Bridge UV Fixture",
+  "resolution": { "width": 32, "height": 16 },
+  "elements": [
+    {
+      "name": "pyramid_mesh",
+      "type": "mesh",
+      "uuid": "2a7f1e77-4b76-4b31-9c63-cc3466bc2f01",
+      "origin": [0, 0, 0],
+      "rotation": [0, 0, 0],
+      "vertices": {
+        "v0": [-4, 0, -4],
+        "v1": [4, 0, -4],
+        "v2": [4, 0, 4],
+        "v3": [-4, 0, 4],
+        "v4": [0, 12, 0]
+      },
+      "faces": {
+        "base": { "vertices": ["v3", "v2", "v1", "v0"], "uv": { "v3": [0, 0], "v2": [8, 0], "v1": [8, 8], "v0": [0, 8] }, "texture": 0 },
+        "front": { "vertices": ["v0", "v1", "v4"], "uv": { "v0": [8, 0], "v1": [16, 0], "v4": [12, 8] }, "texture": 0 },
+        "right": { "vertices": ["v1", "v2", "v4"], "uv": { "v1": [16, 0], "v2": [24, 0], "v4": [20, 8] }, "texture": 0 },
+        "back": { "vertices": ["v2", "v3", "v4"], "uv": { "v2": [24, 0], "v3": [32, 0], "v4": [28, 8] }, "texture": 0 },
+        "left": { "vertices": ["v3", "v0", "v4"], "uv": { "v3": [0, 8], "v0": [8, 8], "v4": [4, 16] }, "texture": 0 }
+      },
+      "shading": "flat",
+      "export": true,
+      "visibility": true
+    }
+  ],
+  "groups": [],
+  "outliner": ["2a7f1e77-4b76-4b31-9c63-cc3466bc2f01"],
+  "textures": [
+    {
+      "name": "fixture_atlas",
+      "id": 0,
+      "uuid": "b3499db0-07b8-4826-9cf3-bdb44d57c551",
+      "path": "texture.png",
+      "relative_path": "texture.png",
+      "width": 32,
+      "height": 16,
+      "uv_width": 32,
+      "uv_height": 16
+    }
+  ]
+}
